@@ -1,3 +1,5 @@
+> 📚 **Repo de formación (archivo):** ejercicio «Introduction to GitHub» de GitHub Skills, ya completado. Se conserva tal cual lo dejó el curso.
+
 # Congratulations! :tada:
 
 <img src="https://octodex.github.com/images/welcometocat.png" align="right" height="250px" />
